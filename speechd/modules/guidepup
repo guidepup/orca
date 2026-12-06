@@ -147,7 +147,7 @@ try {
       }
 
       replyToSpeechDispatcher("203 OK SETTINGS RECEIVED");
-    } else if (line === "SPEAK") {
+    } else if (line === "SPEAK" || line === "CHAR" || line === "KEY") {
       replyToSpeechDispatcher("202 OK SEND DATA");
 
       const data = await receiveData();
